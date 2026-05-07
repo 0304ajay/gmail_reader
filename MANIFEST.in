@@ -1,0 +1,11 @@
+include README.md
+include LICENSE
+include requirements.txt
+recursive-include templates *.md
+recursive-include examples *.py
+exclude *.pyc
+exclude __pycache__
+exclude .git*
+exclude .env*
+exclude credentials.json
+exclude token.json
